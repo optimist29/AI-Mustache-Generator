@@ -1,0 +1,5 @@
+{
+  "name": "AI Mustache Generator",
+  "description": "An AI-powered web application that adds a mustache to uploaded photos, created in the spirit of Movember to encourage donations for men's health.",
+  "requestFramePermissions": []
+}
